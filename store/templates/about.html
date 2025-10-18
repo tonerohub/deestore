@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<header class="bg-dark text-white">
+    <div class="container px-4 px-lg-5 py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bolder">Shop smart, live better</h1>
+                <p class="lead fw-normal text-white-50 mb-4">With Dee's store — curated products, honest prices, thoughtful service.</p>
+                
+                
+            </div>
+            <div class="col-lg-6 text-center">
+                <!-- Replace with a real hero image at static path -->
+                <img src="{% static 'store/images/about-hero.jpg' %}" alt="Shop banner" class="img-fluid rounded shadow-sm mt-3" />
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="container my-5">
+    <!-- Mission -->
+    <section aria-labelledby="mission-heading" class="mb-5">
+        <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+                <h2 id="mission-heading" class="h3">Our Mission</h2>
+                <p class="text-muted">We make everyday shopping smarter — finding quality products at fair prices while delivering exceptional service. We focus on value, sustainability, and convenience.</p>
+                <ul class="list-unstyled text-muted">
+                    <li>Curated selection from trusted suppliers</li>
+                    <li>Transparent pricing and easy returns</li>
+                    <li>Fast, friendly customer support</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <img src="{% static 'store/images/mission.jpg' %}" alt="Our mission" class="img-fluid rounded" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Story -->
+    <section aria-labelledby="story-heading" class="mb-5">
+        <h2 id="story-heading" class="h3">Our Story</h2>
+        <p class="text-muted">Started as a small local shop, Dee's store grew from a simple idea: make great products accessible to everyone. Over the years we expanded online to reach customers beyond our neighborhood while keeping the personal touch that defines us.</p>
+        <p class="text-muted">We believe shopping should be simple, honest, and even a little inspiring — whether you’re buying essentials or discovering something new.</p>
+    </section>
+
+    <!-- Values -->
+    <section aria-labelledby="values-heading" class="mb-5">
+        <h2 id="values-heading" class="h3">Our Values</h2>
+        <div class="row text-muted">
+            <div class="col-md-4 mb-3">
+                <h3 class="h5">Quality</h3>
+                <p>We source items that meet practical needs and stand the test of time.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h3 class="h5">Transparency</h3>
+                <p>Clear pricing, honest descriptions, and reliable reviews help you decide with confidence.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h3 class="h5">Service</h3>
+                <p>Friendly, fast customer care — from order to delivery and beyond.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section aria-labelledby="team-heading" class="mb-5">
+        <h2 id="team-heading" class="h3">Meet the Team</h2>
+        <p class="text-muted mb-4">Small team. Big heart. People behind the service.</p>
+        <div class="row g-4">
+            <div class="col-sm-6 col-md-3 text-center">
+                <img src="{% static 'store/images/team1.jpg' %}" alt="Team member" class="rounded-circle mb-2" style="width:120px;height:120px;object-fit:cover;" />
+                <h4 class="h6 mb-0">Dee</h4>
+                <small class="text-muted">Founder</small>
+            </div>
+            <div class="col-sm-6 col-md-3 text-center">
+                <img src="{% static 'store/images/team2.jpg' %}" alt="Team member" class="rounded-circle mb-2" style="width:120px;height:120px;object-fit:cover;" />
+                <h4 class="h6 mb-0">Alex</h4>
+                <small class="text-muted">Operations</small>
+            </div>
+            <div class="col-sm-6 col-md-3 text-center">
+                <img src="{% static 'store/images/team3.jpg' %}" alt="Team member" class="rounded-circle mb-2" style="width:120px;height:120px;object-fit:cover;" />
+                <h4 class="h6 mb-0">Sam</h4>
+                <small class="text-muted">Customer Care</small>
+            </div>
+            <div class="col-sm-6 col-md-3 text-center">
+                <img src="{% static 'store/images/team4.jpg' %}" alt="Team member" class="rounded-circle mb-2" style="width:120px;height:120px;object-fit:cover;" />
+                <h4 class="h6 mb-0">Rina</h4>
+                <small class="text-muted">Marketing</small>
+            </div>
+        </div>
+    </section>
+
+    
+</main>
+
+{% endblock %}
